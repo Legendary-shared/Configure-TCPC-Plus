@@ -1,0 +1,16 @@
+# Keil build artifacts
+MDK-Project/Output*/
+MDK-Project/Objects/
+MDK-Project/Listings/
+MDK-Project/*.uvoptx
+MDK-Project/*.uvguix.*
+MDK-Project/DebugConfig/
+MDK-Project/JLinkLog.txt
+MDK-Project/JLinkSettings.ini
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.log
+.superpowers/
+MDK-Project_cleanup_backup_*/
